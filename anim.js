@@ -23,7 +23,7 @@ signaler();
 // 1. Liens entre bases et projets
 const tab=$('table.u'),zone=$('#projets');
 if(tab&&zone){
-  const P={iv:['INUBIL-Verify',/inubil-verify-presentation/],pk:['Predykt',/predykt/],covoiturage:['Covoiturage',/mboa-drive/],transtechno:['Transtechno',/transtechno/],nurse:['Nurse Internationale',/nurse-/],bridge:['Bridge',/^$/],stage:['Stage à INUBIL',/^$/]};
+  const P={iv:['INUBIL-Verify',/inubil-verify-presentation/],pk:['Predykt',/predykt/],covoiturage:['Covoiturage',/mboa-drive/],spam:['SMS indésirables',/detecteur-spam/],transtechno:['Transtechno',/transtechno/],nurse:['Nurse Internationale',/nurse-/],bridge:['Bridge',/^$/],stage:['Stage à INUBIL',/^$/]};
   const proj=h=>{const i=h.replace('#','');return i==='inubil-verify'?'iv':i==='predykt'?'pk':P[i]?i:P[i.split('-')[0]]?i.split('-')[0]:null};
   const B={};$$('tr[id^="b-"]',tab).forEach(t=>B[t.id.slice(2)]=$('h3',t));
   const blocs={iv:$('#inubil-verify'),pk:$('#predykt h3')};
